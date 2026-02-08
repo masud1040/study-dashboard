@@ -1,0 +1,5 @@
+{
+  "name": "final dashboard",
+  "description": "A comprehensive, fully responsive React dashboard for students to manage studies, habits, resources, todos, and analytics. Features persistent local storage, data visualization, and PDF exports.",
+  "requestFramePermissions": []
+}
