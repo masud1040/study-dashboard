@@ -37,8 +37,10 @@ const Auth: React.FC<AuthProps> = ({ onLogin }) => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-100 flex items-center justify-center p-4 font-sans">
-      <div className="w-full max-w-5xl bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-[600px]">
+    <div className="min-h-screen bg-slate-100 dark:bg-[#0f172a] flex items-center justify-center p-4 font-sans relative">
+      {/* Grid Line Background */}
+      <div className="grid-bg"></div>
+      <div className="w-full max-w-5xl bg-white dark:bg-slate-800 rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-[600px] relative z-10">
         
         {/* Left Side - Brand & Features */}
         <div className="md:w-1/2 bg-gradient-to-br from-blue-600 to-cyan-500 p-10 text-white flex flex-col justify-between relative overflow-hidden">

@@ -194,7 +194,9 @@ const App: React.FC = () => {
   );
 
   return (
-    <div className="flex min-h-screen bg-slate-50 dark:bg-slate-900 transition-colors duration-200">
+    <div className="flex min-h-screen bg-slate-50 dark:bg-[#0f172a] transition-colors duration-200 relative">
+      {/* Grid Line Background */}
+      <div className="grid-bg"></div>
       {/* Sidebar */}
       <aside 
         className={`fixed inset-y-0 left-0 z-50 w-64 bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 transform transition-transform duration-300 ease-in-out ${
@@ -249,7 +251,7 @@ const App: React.FC = () => {
       )}
 
       {/* Main Content */}
-      <main className="flex-1 flex flex-col h-screen overflow-hidden relative">
+      <main className="flex-1 flex flex-col h-screen overflow-hidden relative z-10">
         {/* Mobile Header */}
         <header className="lg:hidden h-16 bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between px-4 z-30">
           <button onClick={() => setSidebarOpen(true)} className="text-slate-500 dark:text-slate-300 hover:text-primary">
@@ -262,7 +264,7 @@ const App: React.FC = () => {
         </header>
 
         {/* Content Scroll Area */}
-        <div className="flex-1 overflow-y-auto p-4 md:p-8 scroll-smooth bg-slate-50 dark:bg-slate-900">
+        <div className="flex-1 overflow-y-auto p-4 md:p-8 scroll-smooth bg-transparent">
           <div className="max-w-7xl mx-auto">
             {renderPage()}
           </div>
